@@ -1,0 +1,29 @@
+[Unit]
+Description=Cuadre, punto de venta
+After=network.target
+
+[Service]
+User=cuadre
+Group=cuadre
+EnvironmentFile=/etc/cuadre.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning /opt/cuadre/servidor/index.js
+Restart=always
+RestartSec=2
+StateDirectory=cuadre
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictSUIDSGID=true
+LockPersonality=true
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

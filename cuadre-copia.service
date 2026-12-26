@@ -1,0 +1,15 @@
+[Unit]
+Description=Copia de seguridad de Cuadre
+
+[Service]
+Type=oneshot
+User=cuadre
+Group=cuadre
+EnvironmentFile=/etc/cuadre.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning /opt/cuadre/servidor/admin.js respaldo /var/lib/cuadre/copias
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/cuadre
+ProtectHome=true
+PrivateTmp=true

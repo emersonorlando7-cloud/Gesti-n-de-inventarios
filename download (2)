@@ -1,0 +1,12 @@
+node_modules/
+datos/
+*.db
+*.db-*
+*.log
+.env
+.claude/
+.DS_Store
+Thumbs.db
+*.zip
+# Copias de seguridad: tienen datos privados de las tiendas
+cuadre-*.json

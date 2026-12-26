@@ -1,0 +1,15 @@
+{
+  "name": "Cuadre · Punto de venta",
+  "short_name": "Cuadre",
+  "description": "Ventas, inventario, fiado y cuadre de caja, aun sin internet.",
+  "lang": "es-GT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e4e6e5",
+  "theme_color": "#1c1b1a",
+  "icons": [
+    { "src": "icons/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

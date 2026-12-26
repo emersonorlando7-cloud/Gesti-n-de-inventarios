@@ -1,0 +1,11 @@
+{
+  "name": "cuadre-plataforma",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Punto de venta en la nube para varias tiendas, con roles, demo de un mes y licencias.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning servidor/index.js",
+    "admin": "node --disable-warning=ExperimentalWarning servidor/admin.js"
+  }
+}
